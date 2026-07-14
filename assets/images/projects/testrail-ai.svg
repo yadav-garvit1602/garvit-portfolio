@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2B3C"/>
+      <stop offset="55%" stop-color="#122540"/>
+      <stop offset="100%" stop-color="#04070C"/>
+    </linearGradient>
+    <linearGradient id="accent4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3C58E3"/>
+      <stop offset="60%" stop-color="#C2EBFF"/>
+      <stop offset="100%" stop-color="#5AB5E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg4)"/>
+  <g stroke="#5AB5E2" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 84 H600 M0 168 H600 M0 252 H600 M0 336 H600"/>
+    <path d="M100 0 V420 M200 0 V420 M300 0 V420 M400 0 V420 M500 0 V420"/>
+  </g>
+  <!-- ranked checklist -->
+  <g transform="translate(190,60)" font-family="Inter, Arial, sans-serif">
+    <rect x="0" y="0" width="220" height="38" rx="10" fill="#5AB5E2" fill-opacity="0.25" stroke="url(#accent4)" stroke-width="2"/>
+    <text x="16" y="25" font-size="18" fill="#C2EBFF">1 ▸ High-risk test</text>
+    <rect x="0" y="52" width="220" height="38" rx="10" fill="#5AB5E2" fill-opacity="0.12"/>
+    <text x="16" y="77" font-size="18" fill="#98D2E6">2 ▸ Recent failure</text>
+    <rect x="0" y="104" width="220" height="38" rx="10" fill="#5AB5E2" fill-opacity="0.06"/>
+    <text x="16" y="129" font-size="18" fill="#6E8CA0">3 ▸ Stable suite</text>
+  </g>
+  <!-- AI spark -->
+  <g transform="translate(430,80)" fill="url(#accent4)">
+    <path d="M0 -26 L7 -7 L26 0 L7 7 L0 26 L-7 7 L-26 0 L-7 -7 Z"/>
+  </g>
+  <text x="300" y="305" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">TestRail AI</text>
+  <text x="300" y="342" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" letter-spacing="4" fill="#BCBCBC">TEST CASE PRIORITIZATION</text>
+  <rect x="225" y="366" width="150" height="4" rx="2" fill="url(#accent4)"/>
+</svg>

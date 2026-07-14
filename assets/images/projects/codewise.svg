@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#242D39"/>
+      <stop offset="55%" stop-color="#10253C"/>
+      <stop offset="100%" stop-color="#05080D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3C58E3"/>
+      <stop offset="60%" stop-color="#C2EBFF"/>
+      <stop offset="100%" stop-color="#5AB5E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#bg)"/>
+  <g stroke="#5AB5E2" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 95 H600 M0 190 H600 M0 285 H600 M0 380 H600 M0 475 H600 M0 570 H600 M0 665 H600"/>
+    <path d="M75 0 V760 M150 0 V760 M225 0 V760 M300 0 V760 M375 0 V760 M450 0 V760 M525 0 V760"/>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#5AB5E2" fill-opacity="0.35">
+    <text x="60" y="150">if (risk.critical) flag();</text>
+    <text x="330" y="240">score: 88</text>
+    <text x="90" y="620">repos: 35 scanned</text>
+    <text x="350" y="680">agents: active</text>
+  </g>
+  <text x="300" y="345" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="96" font-weight="bold" fill="url(#accent)">&lt;/&gt;</text>
+  <text x="300" y="435" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">Codewise</text>
+  <text x="300" y="478" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="19" letter-spacing="4" fill="#BCBCBC">AI DUE DILIGENCE PLATFORM</text>
+  <rect x="215" y="510" width="170" height="4" rx="2" fill="url(#accent)"/>
+</svg>
